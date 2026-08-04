@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: qa-engineering-roadmap
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: PORT
+        value: 8080

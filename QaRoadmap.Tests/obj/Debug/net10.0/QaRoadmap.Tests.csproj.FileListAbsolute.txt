@@ -128,3 +128,4 @@ C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Tests\obj\Debug\net10.0\refint\QaRoadm
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Tests\obj\Debug\net10.0\QaRoadmap.Tests.pdb
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Tests\obj\Debug\net10.0\QaRoadmap.Tests.genruntimeconfig.cache
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Tests\obj\Debug\net10.0\ref\QaRoadmap.Tests.dll
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Tests\obj\Debug\net10.0\QaRoadmap.Tests.sourcelink.json

@@ -1,0 +1,5 @@
+<div class="roadmap-overview" aria-label="Recommended QA automation engineer learning path">
+ <div class="map-heading"><span class="eyebrow">QA AUTOMATION ENGINEER</span><h2>Recommended learning path</h2><small>Follow the connected stages in order</small></div>
+ <div class="route-map">@foreach(var stage in Stages.Take(8)){<a class="route-node route-@stage.Order" href="roadmap/@stage.Slug"><span>@StageMark(stage)</span><div><small>STAGE @stage.Order.ToString("00")</small><strong>@stage.Title</strong></div></a>}</div>
+</div>
+@code{[Parameter]public IReadOnlyList<RoadmapStage> Stages{get;set;}=[];string StageMark(RoadmapStage s)=>s.Slug switch{"qa-foundations"=>"QA","technical-foundations"=>"C#","web-testing"=>"WEB","api-testing"=>"API","mobile-testing"=>"APP","automation"=>"AUT","qa-workflow"=>"CI","professional-skills"=>"PRO",_=>s.Order.ToString()};}

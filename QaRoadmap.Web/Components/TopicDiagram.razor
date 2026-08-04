@@ -1,0 +1,2 @@
+<figure class="topic-diagram"><figcaption>@Title</figcaption><div>@foreach(var step in Steps){<span>@step</span>}</div></figure>
+@code{[Parameter]public string Title{get;set;}="Learning flow";[Parameter]public IReadOnlyList<string> Steps{get;set;}=[];}

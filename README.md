@@ -1,13 +1,15 @@
-# QA Command Center
+# QA Engineering Roadmap
 
-A responsive, static Blazor WebAssembly learning website that turns modern QA engineering into a connected path: **Learn → Practice → Automate → Execute → Build a Portfolio**.
+A responsive public information website and practical guide to software testing and test automation. It is the informational companion to the separate LearningPortal application.
+
+For the complete course sequence, learner prerequisites, completion criteria, portfolio guidance, and a presentation talk track, see [QA-ROADMAP-GUIDE.md](QA-ROADMAP-GUIDE.md).
 
 ## Features
 
 - Nine content-driven roadmap tracks with distinct command-center visuals and curricula
 - Playwright, `HttpClient`, Appium, NUnit, CI/CD, and professional workflow examples
 - Search and local filtering for tracks and nine portfolio projects
-- Configurable Learning Portal CTA, dashboard mockup, light/dark/system themes
+- Configurable LearningPortal access, roadmap overview panel, light-default/dark/system themes
 - Keyboard navigation, visible focus, reduced motion, responsive 320px layouts
 - Cached JSON data services with loading, error, and empty states
 - No database, backend, tracking, remote fonts, stock photos, or paid dependency
@@ -44,6 +46,36 @@ Production static files are written to `QaRoadmap.Web/bin/Release/net10.0/publis
 
 ## Static deployment
 
+## Docker and Render Web Service
+
+The repository includes a multi-stage [Dockerfile](Dockerfile). It publishes the Blazor application with the .NET 10 SDK and serves only the generated static files from Nginx. The included Nginx configuration returns `index.html` for application routes, so direct navigation to `/roadmap`, `/projects`, and track pages works.
+
+Build and test locally:
+
+```bash
+docker build -t qa-engineering-roadmap .
+docker run --rm -p 8080:8080 qa-engineering-roadmap
+```
+
+Open `http://localhost:8080`. The container health endpoint is `http://localhost:8080/health`.
+
+### Deploy to Render from a repository
+
+1. Push this repository to GitHub or GitLab.
+2. In Render, select **New → Blueprint** and connect the repository.
+3. Render detects `render.yaml`, builds `Dockerfile`, and checks `/health`.
+4. Select the free instance type if Render still offers it for your account and region.
+5. Deploy and verify `/`, `/roadmap`, and `/roadmap/web-testing` directly.
+
+Alternatively, create a **Web Service**, select the Docker runtime, and keep these settings:
+
+- Dockerfile path: `./Dockerfile`
+- Docker build context: `.`
+- Health check path: `/health`
+- Port: Render supplies `PORT`; the container defaults to `8080`
+
+No database, persistent disk, secret, or paid add-on is required. Render pricing and free-service limits can change, so verify current limits before deployment.
+
 ### Cloudflare Pages
 
 Build command: `dotnet publish QaRoadmap.Web/QaRoadmap.Web.csproj -c Release`
@@ -78,4 +110,4 @@ Add release screenshots here after deployment: homepage dashboard, roadmap filte
 
 ## License and notices
 
-Project content is available for your own use; choose and add a repository license before redistribution. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Future improvements may include a hosted learner account system, persisted progress, and community discussions; these are not represented as available today.
+Project content is available for your own use; choose and add a repository license before redistribution. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). The official LearningPortal logo remains a documented placeholder until an approved asset and brand-use terms are supplied.

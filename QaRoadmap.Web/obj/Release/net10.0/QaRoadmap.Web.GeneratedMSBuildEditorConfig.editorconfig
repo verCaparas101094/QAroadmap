@@ -32,6 +32,10 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/BrandLogo.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xCcmFuZExvZ28ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/CodeExample.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xDb2RlRXhhbXBsZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
@@ -44,12 +48,12 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xIZWFkZXIucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/LearningDashboardMockup.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMZWFybmluZ0Rhc2hib2FyZE1vY2t1cC5yYXpvcg==
-build_metadata.AdditionalFiles.CssScope = 
-
 [C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/PortalLink.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQb3J0YWxMaW5rLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/RoadmapOverviewPanel.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb2FkbWFwT3ZlcnZpZXdQYW5lbC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/ScrollToTop.razor]
@@ -62,6 +66,14 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/ThemeToggle.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xUaGVtZVRvZ2dsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/ToolGroup.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xUb29sR3JvdXAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/TopicDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xUb3BpY0RpYWdyYW0ucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Layout/MainLayout.razor]

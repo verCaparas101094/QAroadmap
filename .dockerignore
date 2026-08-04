@@ -1,0 +1,17 @@
+.git
+.github
+.agents
+.codex
+.run.stdout.log
+.run.stderr.log
+**/bin
+**/obj
+**/.vs
+**/.vscode
+**/TestResults
+QaRoadmap.Tests
+*.user
+*.suo
+*.md
+!README.md
+!THIRD-PARTY-NOTICES.md

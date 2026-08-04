@@ -207,9 +207,6 @@ C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_frame
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\icudt_CJK.tjcz0u77k5.dat
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\icudt_EFIGS.tptq2av103.dat
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\icudt_no_CJK.lfu7j35m59.dat
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\QaRoadmap.Web.gulfctj9pv.wasm
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\QaRoadmap.Web.86ocsnq5sg.pdb
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\dotnet.xvelfweoto.js
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\blazor.webassembly.w3qd1tpl0e.js.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\Microsoft.AspNetCore.Authorization.4w3z20tuqk.wasm.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\Microsoft.AspNetCore.Components.0z8r7oen0q.wasm.gz
@@ -418,9 +415,6 @@ C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_frame
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\icudt_CJK.tjcz0u77k5.dat.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\icudt_EFIGS.tptq2av103.dat.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\icudt_no_CJK.lfu7j35m59.dat.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\QaRoadmap.Web.gulfctj9pv.wasm.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\QaRoadmap.Web.86ocsnq5sg.pdb.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\dotnet.xvelfweoto.js.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\QaRoadmap.Web.staticwebassets.runtime.json
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\QaRoadmap.Web.staticwebassets.endpoints.json
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\QaRoadmap.Web.dll
@@ -851,10 +845,8 @@ C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\blazor.build.b
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\dotnet.js
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\staticwebassets\htmlassetplaceholders\build\m0prpjsxgn.html
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\f9o902iofb-{0}-99zm1jdh75-99zm1jdh75.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\8obev6pyjc-{0}-ot2o6gaf75-ot2o6gaf75.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\tybf3twb28-{0}-48syteoitr-48syteoitr.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\a32g3gjgn9-{0}-h0qce1dyp3-h0qce1dyp3.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\amohueah75-{0}-wb84jqeiqp-wb84jqeiqp.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\rfuwo9jmt7-{0}-nl0mlb6xtd-nl0mlb6xtd.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\n9vc9s6ca0-{0}-t9crbl93gv-t9crbl93gv.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\t81nyhy54x-{0}-648105dtir-648105dtir.gz
@@ -904,7 +896,6 @@ C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\j53
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\a5761oggc2-{0}-63fj8s7r0e-63fj8s7r0e.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\5bijijnbe7-{0}-klovxynaef-klovxynaef.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\sjfecwi1zc-{0}-iag0ou56lh-iag0ou56lh.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\j5zistl9k0-{0}-wjfnbfiw2m-wjfnbfiw2m.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\kap4fplw6p-{0}-w3qd1tpl0e-w3qd1tpl0e.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\yj80sfzr44-{0}-4w3z20tuqk-4w3z20tuqk.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\hazhfjaoit-{0}-0z8r7oen0q-0z8r7oen0q.gz
@@ -1113,10 +1104,6 @@ C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\3wj
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\ggm93bjg6j-{0}-tjcz0u77k5-tjcz0u77k5.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\9kmtf4zwsw-{0}-tptq2av103-tptq2av103.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\b1ffetoc3q-{0}-lfu7j35m59-lfu7j35m59.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\z6i7aqoxuv-{0}-gulfctj9pv-gulfctj9pv.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\46ovn5gphz-{0}-86ocsnq5sg-86ocsnq5sg.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\9y1qam8imy-{0}-xvelfweoto-xvelfweoto.gz
-C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\2caq2ht0by-{0}-coqxt7yq86-coqxt7yq86.gz
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\staticwebassets.build.json
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\staticwebassets.build.json.cache
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\staticwebassets.development.json
@@ -1127,3 +1114,17 @@ C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\QaRoadmap.Web.
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\refint\QaRoadmap.Web.dll
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\QaRoadmap.Web.pdb
 C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\ref\QaRoadmap.Web.dll
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\QaRoadmap.Web.ffb9aj2vhx.wasm
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\QaRoadmap.Web.2qb1byec95.pdb
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\dotnet.z0rtcnmt5j.js
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\QaRoadmap.Web.ffb9aj2vhx.wasm.gz
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\QaRoadmap.Web.2qb1byec95.pdb.gz
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\wwwroot\_framework\dotnet.z0rtcnmt5j.js.gz
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\QaRoadmap.Web.sourcelink.json
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\8obev6pyjc-{0}-ryjsm3vxs4-ryjsm3vxs4.gz
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\amohueah75-{0}-vrqvi7dr0c-vrqvi7dr0c.gz
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\j5zistl9k0-{0}-4uibnoo471-4uibnoo471.gz
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\z6i7aqoxuv-{0}-ffb9aj2vhx-ffb9aj2vhx.gz
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\46ovn5gphz-{0}-2qb1byec95-2qb1byec95.gz
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\9y1qam8imy-{0}-z0rtcnmt5j-z0rtcnmt5j.gz
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\obj\Release\net10.0\compressed\2caq2ht0by-{0}-yo39307abm-yo39307abm.gz
