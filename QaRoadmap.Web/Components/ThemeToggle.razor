@@ -1,0 +1,3 @@
+@inject IJSRuntime JS
+<button class="icon-button" aria-label="Change color theme" @onclick="Cycle">@icon</button>
+@code{string theme="system",icon="◐";async Task Cycle(){theme=theme switch{"system"=>"dark","dark"=>"light",_=>"system"};icon=theme switch{"dark"=>"☾","light"=>"☀",_=>"◐"};await JS.InvokeVoidAsync("qa.setTheme",theme);}}

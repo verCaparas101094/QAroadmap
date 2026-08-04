@@ -1,0 +1,101 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.VerifyReferenceTrimCompatibility = 
+build_property.VerifyReferenceAotCompatibility = 
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = browser
+build_property.RootNamespace = QaRoadmap.Web
+build_property.RootNamespace = QaRoadmap.Web
+build_property.ProjectDir = C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = false
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/CodeExample.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xDb2RlRXhhbXBsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/Footer.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xGb290ZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/Header.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xIZWFkZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/LearningDashboardMockup.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMZWFybmluZ0Rhc2hib2FyZE1vY2t1cC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/PortalLink.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQb3J0YWxMaW5rLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/ScrollToTop.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTY3JvbGxUb1RvcC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/SectionHeading.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTZWN0aW9uSGVhZGluZy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/ThemeToggle.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xUaGVtZVRvZ2dsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/About.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/LearningPortal.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm5pbmdQb3J0YWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/NotFound.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/Projects.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVjdHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/Roadmap.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUm9hZG1hcC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/Track.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhY2sucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 

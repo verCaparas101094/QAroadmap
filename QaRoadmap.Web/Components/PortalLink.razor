@@ -1,0 +1,3 @@
+@inject LearningPortalService Portal
+<a href="@Portal.Url" class="@CssClass" target="@(Portal.IsExternal?"_blank":null)" rel="@(Portal.IsExternal?"noopener noreferrer":null)" aria-label="@(Text+(Portal.IsExternal?" (opens in a new tab)":""))">@Text @(Portal.IsExternal?"↗":"")</a>
+@code{[Parameter]public string Text{get;set;}="Open Learning Portal";[Parameter]public string CssClass{get;set;}="button";}

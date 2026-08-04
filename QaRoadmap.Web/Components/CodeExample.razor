@@ -1,0 +1,3 @@
+@inject IJSRuntime JS
+<div class="code-frame"><div class="code-toolbar"><span>@Language @(Filename is null?"":$"· {Filename}")</span><button @onclick="Copy">@(copied?"Copied ✓":"Copy")</button></div><pre><code>@Code</code></pre>@if(Explanation is not null){<p class="code-note">@Explanation</p>}</div>
+@code{[Parameter]public string Language{get;set;}="C#";[Parameter]public string? Filename{get;set;}[Parameter]public string Code{get;set;}="";[Parameter]public string? Explanation{get;set;}bool copied;async Task Copy(){await JS.InvokeVoidAsync("navigator.clipboard.writeText",Code);copied=true;}}

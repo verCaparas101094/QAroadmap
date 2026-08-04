@@ -1,0 +1,3 @@
+@inject IJSRuntime JS
+<button class="scroll-top" aria-label="Scroll to top" @onclick="Top">↑</button>
+@code{async Task Top()=>await JS.InvokeVoidAsync("qa.scrollTop");}

@@ -1,0 +1,4 @@
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\publish\wwwroot\index.html
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\publish\QaRoadmap.Web.runtimeconfig.json
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\publish\dotnet.js
+C:\Projects\qaroadmap\QAroadmap\QaRoadmap.Web\bin\Release\net10.0\publish\web.config
