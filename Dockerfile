@@ -7,7 +7,7 @@ ENV DOTNET_CLI_TELEMETRY_OPTOUT=1 \
     DOTNET_NOLOGO=1 \
     NUGET_XMLDOC_MODE=skip
 
-COPY NuGet.Config QaRoadmap.slnx ./
+COPY NuGet.Config QaRoadmap.slnx THIRD-PARTY-NOTICES.md ./
 COPY QaRoadmap.Web/QaRoadmap.Web.csproj QaRoadmap.Web/
 COPY QaRoadmap.Tests/QaRoadmap.Tests.csproj QaRoadmap.Tests/
 RUN dotnet restore QaRoadmap.slnx --configfile NuGet.Config
