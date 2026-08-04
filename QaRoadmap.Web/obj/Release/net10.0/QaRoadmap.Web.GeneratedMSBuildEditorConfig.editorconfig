@@ -52,6 +52,10 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQb3J0YWxMaW5rLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/PortalShowcase.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQb3J0YWxTaG93Y2FzZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Components/RoadmapOverviewPanel.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb2FkbWFwT3ZlcnZpZXdQYW5lbC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
@@ -90,6 +94,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/LearningPortal.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm5pbmdQb3J0YWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/LearningPortalPreview.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm5pbmdQb3J0YWxQcmV2aWV3LnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Projects/qaroadmap/QAroadmap/QaRoadmap.Web/Pages/NotFound.razor]

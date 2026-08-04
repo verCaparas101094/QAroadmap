@@ -48,7 +48,7 @@ Production static files are written to `QaRoadmap.Web/bin/Release/net10.0/publis
 
 ## Docker and Render Web Service
 
-The repository includes a multi-stage [Dockerfile](Dockerfile). It publishes the Blazor application with the .NET 10 SDK and serves only the generated static files from Nginx. The included Nginx configuration returns `index.html` for application routes, so direct navigation to `/roadmap`, `/projects`, and track pages works.
+The repository includes a multi-stage [Dockerfile](Dockerfile). It publishes the Blazor application with the .NET 10 SDK and serves only the generated static files from Nginx. The included Nginx configuration returns `index.html` for application routes, so direct navigation to `/roadmap`, `/projects`, track pages, and `/learning-portal/preview` works. The published image includes the optimized LearningPortal preview crops under `wwwroot/images/portal/cropped`; the larger source-only screenshot folder is excluded from the Docker build context.
 
 Build and test locally:
 

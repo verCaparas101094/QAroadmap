@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QaRoadmap.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2e925592afc9350831d281ec198b08336211cdcb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2c160d35c9ad2d4786a160386883042dcaa8b122")]
 [assembly: System.Reflection.AssemblyProductAttribute("QaRoadmap.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QaRoadmap.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
