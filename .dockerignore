@@ -9,7 +9,6 @@
 **/.vs
 **/.vscode
 **/TestResults
-QaRoadmap.Tests
 QaRoadmap.Web/screenshots
 *.user
 *.suo

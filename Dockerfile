@@ -9,11 +9,24 @@ ENV DOTNET_CLI_TELEMETRY_OPTOUT=1 \
 
 COPY NuGet.Config QaRoadmap.slnx ./
 COPY QaRoadmap.Web/QaRoadmap.Web.csproj QaRoadmap.Web/
-RUN dotnet restore QaRoadmap.Web/QaRoadmap.Web.csproj --configfile NuGet.Config
+COPY QaRoadmap.Tests/QaRoadmap.Tests.csproj QaRoadmap.Tests/
+RUN dotnet restore QaRoadmap.slnx --configfile NuGet.Config
 
 COPY QaRoadmap.Web/ QaRoadmap.Web/
+COPY QaRoadmap.Tests/ QaRoadmap.Tests/
+
+# Validate on Linux before creating the deployable static site.
+RUN dotnet build QaRoadmap.slnx \
+    --configuration ${BUILD_CONFIGURATION} \
+    --no-restore \
+    && dotnet test QaRoadmap.slnx \
+    --configuration ${BUILD_CONFIGURATION} \
+    --no-build \
+    --no-restore
+
 RUN dotnet publish QaRoadmap.Web/QaRoadmap.Web.csproj \
     --configuration ${BUILD_CONFIGURATION} \
+    --no-build \
     --no-restore \
     --output /app/publish
 
