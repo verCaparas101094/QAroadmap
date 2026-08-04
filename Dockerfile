@@ -3,6 +3,7 @@ FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 
 ARG BUILD_CONFIGURATION=Release
+ARG STARTUP_FIX_VERSION=2026-08-05
 ENV DOTNET_CLI_TELEMETRY_OPTOUT=1 \
     DOTNET_NOLOGO=1 \
     NUGET_XMLDOC_MODE=skip
@@ -32,6 +33,7 @@ RUN dotnet publish QaRoadmap.Web/QaRoadmap.Web.csproj \
 
 # Fail the image build if the public portal showcase was not published.
 RUN test -f /app/publish/wwwroot/index.html \
+    && test -f /app/publish/wwwroot/appsettings.json \
     && test -f /app/publish/wwwroot/images/portal/cropped/student-roadmaps-desktop-preview.png \
     && test -f /app/publish/wwwroot/images/portal/cropped/student-course-catalogue-desktop-preview.png
 

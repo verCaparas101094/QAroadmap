@@ -83,3 +83,12 @@ html[data-theme=dark]{--lp-background:#0f1423;--lp-background-soft:#141b2d;--lp-
 .preview-gallery article{animation:previewCardIn .55s ease both}.preview-gallery article:nth-child(2){animation-delay:.06s}.preview-gallery article:nth-child(3){animation-delay:.12s}.preview-gallery article:nth-child(4){animation-delay:.18s}.preview-gallery article:nth-child(5){animation-delay:.24s}.preview-gallery article:nth-child(6){animation-delay:.3s}.preview-gallery article:nth-child(7){animation-delay:.36s}.preview-gallery article:nth-child(8){animation-delay:.42s}
 @keyframes previewCardIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.preview-gallery article{animation:none}}
+
+/* Blazor startup and recoverable error states */
+#app>.loading-progress{display:block;width:72px;height:72px;margin:18vh auto 1rem;transform:rotate(-90deg)}
+#app>.loading-progress circle{fill:none;stroke:var(--lp-border);stroke-width:8%}
+#app>.loading-progress circle:last-child{stroke:var(--lp-blue-600);stroke-dasharray:calc(3.141 * var(--blazor-load-percentage,0%)),500%;transition:stroke-dasharray .1s ease-in-out}
+#app>.loading-progress-text{position:absolute;left:0;right:0;top:calc(18vh + 82px);color:var(--lp-text-secondary);text-align:center;font-size:.86rem}
+#app>.loading-progress-text::after{content:var(--blazor-load-percentage-text,"Loading…")}
+#blazor-error-ui{display:none;position:fixed;right:1rem;bottom:1rem;left:1rem;z-index:1000;padding:1rem 3rem 1rem 1rem;background:var(--lp-danger-soft,#fee9e7);border:1px solid #efb4ae;border-radius:8px;color:#7a1d16;box-shadow:var(--lp-shadow-medium)}
+#blazor-error-ui .reload{font-weight:800;color:#8f231b}#blazor-error-ui .dismiss{position:absolute;right:1rem;cursor:pointer}

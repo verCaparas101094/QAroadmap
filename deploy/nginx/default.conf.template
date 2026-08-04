@@ -6,6 +6,25 @@ server {
     root /usr/share/nginx/html;
     index index.html;
 
+    # These files coordinate a specific application release. Never reuse them
+    # across deployments because they reference versioned framework assets.
+    location = /index.html {
+        try_files $uri =404;
+        add_header Cache-Control "no-store, no-cache, must-revalidate" always;
+        add_header Pragma "no-cache" always;
+        add_header Expires "0" always;
+    }
+
+    location = /appsettings.json {
+        try_files $uri =404;
+        add_header Cache-Control "no-store, no-cache, must-revalidate" always;
+    }
+
+    location = /_framework/blazor.boot.json {
+        try_files $uri =404;
+        add_header Cache-Control "no-store, no-cache, must-revalidate" always;
+    }
+
     # Fingerprinted framework assets can be cached for a year.
     location /_framework/ {
         try_files $uri =404;
