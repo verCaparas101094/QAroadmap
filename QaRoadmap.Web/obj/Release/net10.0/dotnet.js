@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "QaRoadmap.Web",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-7IZUtpPnlRfE+hgxbPu25csi9kwh9E1VTY8rwiEEj8I=",
+    "hash": "sha256-EQOiFUwmWQWwrVO98sfNvR43+Y18hdP6wrExqA7fBMs=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.puryxhmhq9.js"
@@ -1242,16 +1242,16 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "QaRoadmap.Web.wasm",
-        "name": "QaRoadmap.Web.brbm2oom6w.wasm",
-        "hash": "sha256-+XgkShun/8j1bIwFkY6T8jsDlJK7qpyRDcgCoCdkDsQ=",
+        "name": "QaRoadmap.Web.1dg6pbknkh.wasm",
+        "hash": "sha256-VV1XGtiPxnUd3gYZ+KRJxd/CdzSIhERCNn1wu86dlOc=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "QaRoadmap.Web.pdb",
-        "name": "QaRoadmap.Web.pxzmlfsl1i.pdb",
-        "hash": "sha256-k8/7EdA4TG3GjmKxu6LTAuuyC68a2ShVP/zsX9XeJAY=",
+        "name": "QaRoadmap.Web.gu5pz8mo54.pdb",
+        "hash": "sha256-KJOBaIeS8zmRu1nNyJbtuh2W0zJ5D6K5umqLB6borwE=",
         "cache": "force-cache"
       }
     ],
