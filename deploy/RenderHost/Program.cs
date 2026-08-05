@@ -1,5 +1,10 @@
 using Microsoft.AspNetCore.StaticFiles;
 
+// Render's shared container environment can have a very small inotify quota.
+// This static host never needs appsettings hot reload, so prevent the default
+// host builder from allocating file-system watchers before it is created.
+Environment.SetEnvironmentVariable("DOTNET_HOSTBUILDER__RELOADCONFIGONCHANGE", "false");
+
 var builder = WebApplication.CreateBuilder(args);
 var port = Environment.GetEnvironmentVariable("PORT") ?? "10000";
 builder.WebHost.UseUrls($"http://0.0.0.0:{port}");

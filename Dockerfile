@@ -48,6 +48,7 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
 ARG SITE_RELEASE_VERSION=2026-08-05-render-host-v6
 ENV PORT=10000 \
     ASPNETCORE_ENVIRONMENT=Production \
+    DOTNET_HOSTBUILDER__RELOADCONFIGONCHANGE=false \
     DOTNET_EnableDiagnostics=0
 
 LABEL org.opencontainers.image.title="QA Engineering Roadmap" \
