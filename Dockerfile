@@ -3,7 +3,7 @@ FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 
 ARG BUILD_CONFIGURATION=Release
-ARG STARTUP_FIX_VERSION=2026-08-05
+ARG SITE_RELEASE_VERSION=2026-08-05-preview
 ENV DOTNET_CLI_TELEMETRY_OPTOUT=1 \
     DOTNET_NOLOGO=1 \
     NUGET_XMLDOC_MODE=skip
@@ -35,7 +35,8 @@ RUN dotnet publish QaRoadmap.Web/QaRoadmap.Web.csproj \
 RUN test -f /app/publish/wwwroot/index.html \
     && test -f /app/publish/wwwroot/appsettings.json \
     && test -f /app/publish/wwwroot/images/portal/cropped/student-roadmaps-desktop-preview.png \
-    && test -f /app/publish/wwwroot/images/portal/cropped/student-course-catalogue-desktop-preview.png
+    && test -f /app/publish/wwwroot/images/portal/cropped/student-course-catalogue-desktop-preview.png \
+    && test "$(find /app/publish/wwwroot/images/portal/cropped -maxdepth 1 -type f -name '*-preview.png' | wc -l)" -eq 10
 
 # Serve the generated static files with SPA fallback for direct route navigation.
 FROM nginx:1.27-alpine AS runtime
@@ -49,6 +50,7 @@ COPY deploy/nginx/default.conf.template /etc/nginx/templates/default.conf.templa
 COPY --from=build /app/publish/wwwroot /usr/share/nginx/html
 
 EXPOSE 8080
+STOPSIGNAL SIGQUIT
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
     CMD wget --quiet --tries=1 --spider "http://127.0.0.1:${PORT}/" || exit 1
 
