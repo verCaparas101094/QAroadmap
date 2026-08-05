@@ -48,16 +48,16 @@ Production static files are written to `QaRoadmap.Web/bin/Release/net10.0/publis
 
 ## Docker and Render Web Service
 
-The repository includes a multi-stage [Dockerfile](Dockerfile). Its Linux SDK stage restores the solution, builds it, runs all tests, and publishes the Blazor application. The runtime stage serves only the generated static files from Nginx. A failed test stops the container build before deployment. The build also verifies that all ten cropped LearningPortal screenshots were published. The Nginx configuration uses explicit WebAssembly, JavaScript, JSON, and CSS MIME types and returns `index.html` for direct application-route navigation. Runtime caching and dynamic compression are intentionally disabled while the Render deployment is stabilized, preventing old boot assets from being mixed with a new release.
+The repository includes a multi-stage [Dockerfile](Dockerfile). Its Linux SDK stage restores the solution, builds it, runs all tests, and publishes the Blazor application. The runtime image uses a minimal ASP.NET Core host that listens on Render's `PORT` (default `10000`), serves WebAssembly with the correct content types, and falls back to `index.html` for client-side routes. A failed build or test stops deployment. Static caching is disabled so a new deployment cannot combine an old Blazor boot manifest with newly fingerprinted framework files.
 
 Build and test locally:
 
 ```bash
 docker build -t qa-engineering-roadmap .
-docker run --rm -p 8080:8080 qa-engineering-roadmap
+docker run --rm -p 10000:10000 qa-engineering-roadmap
 ```
 
-Open `http://localhost:8080`. The container health endpoint is `http://localhost:8080/health`.
+Open `http://localhost:10000`. The container health endpoint is `http://localhost:10000/health`.
 
 ### Deploy to Render from a repository
 
@@ -72,7 +72,7 @@ Alternatively, create a **Web Service**, select the Docker runtime, and keep the
 - Dockerfile path: `./Dockerfile`
 - Docker build context: `.`
 - Health check path: `/health`
-- Port: Render supplies `PORT`; the container defaults to `8080`
+- Port: Render supplies `PORT`; the container defaults to `10000`
 
 No database, persistent disk, secret, or paid add-on is required. Render pricing and free-service limits can change, so verify current limits before deployment.
 

@@ -1,0 +1,4 @@
+C:\Projects\qaroadmap\QAroadmap\.render-check\site\wwwroot\index.html
+C:\Projects\qaroadmap\QAroadmap\.render-check\site\QaRoadmap.Web.runtimeconfig.json
+C:\Projects\qaroadmap\QAroadmap\.render-check\site\dotnet.js
+C:\Projects\qaroadmap\QAroadmap\.render-check\site\web.config

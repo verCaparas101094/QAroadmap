@@ -10,10 +10,12 @@ ENV DOTNET_CLI_TELEMETRY_OPTOUT=1 \
 COPY NuGet.Config QaRoadmap.slnx THIRD-PARTY-NOTICES.md ./
 COPY QaRoadmap.Web/QaRoadmap.Web.csproj QaRoadmap.Web/
 COPY QaRoadmap.Tests/QaRoadmap.Tests.csproj QaRoadmap.Tests/
+COPY deploy/RenderHost/RenderHost.csproj deploy/RenderHost/
 RUN dotnet restore QaRoadmap.slnx --configfile NuGet.Config
 
 COPY QaRoadmap.Web/ QaRoadmap.Web/
 COPY QaRoadmap.Tests/ QaRoadmap.Tests/
+COPY deploy/RenderHost/ deploy/RenderHost/
 
 # Validate on Linux before creating the deployable static site.
 RUN dotnet build QaRoadmap.slnx \
@@ -26,9 +28,13 @@ RUN dotnet build QaRoadmap.slnx \
 
 RUN dotnet publish QaRoadmap.Web/QaRoadmap.Web.csproj \
     --configuration ${BUILD_CONFIGURATION} \
-    --no-build \
     --no-restore \
     --output /app/publish
+
+RUN dotnet publish deploy/RenderHost/RenderHost.csproj \
+    --configuration ${BUILD_CONFIGURATION} \
+    --no-restore \
+    --output /app/host
 
 # Fail the image build if the public portal showcase was not published.
 RUN test -f /app/publish/wwwroot/index.html \
@@ -37,22 +43,21 @@ RUN test -f /app/publish/wwwroot/index.html \
     && test -f /app/publish/wwwroot/images/portal/cropped/student-course-catalogue-desktop-preview.png \
     && test "$(find /app/publish/wwwroot/images/portal/cropped -maxdepth 1 -type f -name '*-preview.png' | wc -l)" -eq 10
 
-# Serve the generated static files with SPA fallback for direct route navigation.
-FROM nginx:1.27-alpine AS runtime
-ARG SITE_RELEASE_VERSION=2026-08-05-runtime-stabilization-v3
-ENV PORT=8080
+# Serve the static WebAssembly output from a Render-compatible .NET host.
+FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+ARG SITE_RELEASE_VERSION=2026-08-05-render-host-v6
+ENV PORT=10000 \
+    ASPNETCORE_ENVIRONMENT=Production \
+    DOTNET_EnableDiagnostics=0
 
 LABEL org.opencontainers.image.title="QA Engineering Roadmap" \
       org.opencontainers.image.description="Public QA roadmap and LearningPortal preview" \
       org.opencontainers.image.source="repository-root" \
       org.opencontainers.image.version="${SITE_RELEASE_VERSION}"
 
-COPY deploy/nginx/default.conf.template /etc/nginx/templates/default.conf.template
-COPY --from=build /app/publish/wwwroot /usr/share/nginx/html
+WORKDIR /app
+COPY --from=build /app/host ./
+COPY --from=build /app/publish/wwwroot ./wwwroot
 
-EXPOSE 8080
-STOPSIGNAL SIGQUIT
-HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
-    CMD wget --quiet --tries=1 --spider "http://127.0.0.1:${PORT}/" || exit 1
-
-CMD ["nginx", "-g", "daemon off;"]
+EXPOSE 10000
+ENTRYPOINT ["dotnet", "RenderHost.dll"]

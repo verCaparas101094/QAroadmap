@@ -8,8 +8,7 @@
 | xUnit | Content validation tests | 2.9.3 | Apache-2.0 | xunit.net | Development |
 | Microsoft.NET.Test.Sdk | Test execution | 18.3.0 | MIT | NuGet / microsoft | Development |
 | coverlet.collector | Coverage collection | 8.0.1 | MIT | github.com/coverlet-coverage | Development |
-| Nginx | Static container web server and SPA fallback | 1.27 Alpine image | BSD-2-Clause | nginx.org / Docker Hub official image | Deployment |
-| Alpine Linux | Runtime container base | Image-managed | Multiple open-source licenses | alpine.org | Deployment |
+| ASP.NET Core Runtime | Static container host and SPA fallback | 10.0 | MIT | github.com/dotnet/aspnetcore | Deployment |
 
 No external fonts, photographs, icon packs, analytics, paid actions, or remote JavaScript are loaded. Visuals are original HTML/CSS/Razor components. The CI workflow uses only GitHub-authored standard actions; consult their repositories for MIT license notices.
 

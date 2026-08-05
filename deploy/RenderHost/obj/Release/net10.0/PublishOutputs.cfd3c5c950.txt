@@ -1,0 +1,5 @@
+C:\Projects\qaroadmap\QAroadmap\.render-host-test\RenderHost.exe
+C:\Projects\qaroadmap\QAroadmap\.render-host-test\RenderHost.dll
+C:\Projects\qaroadmap\QAroadmap\.render-host-test\RenderHost.deps.json
+C:\Projects\qaroadmap\QAroadmap\.render-host-test\RenderHost.runtimeconfig.json
+C:\Projects\qaroadmap\QAroadmap\.render-host-test\RenderHost.pdb

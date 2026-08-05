@@ -1,0 +1,1 @@
+window.qa={setTheme:function(t){localStorage.setItem('qa-theme',t);document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark'):t},scrollTop:function(){window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};

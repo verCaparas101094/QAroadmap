@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="deploy/RenderHost/RenderHost.csproj" />
   <Project Path="QaRoadmap.Tests/QaRoadmap.Tests.csproj" />
   <Project Path="QaRoadmap.Web/QaRoadmap.Web.csproj" />
 </Solution>
