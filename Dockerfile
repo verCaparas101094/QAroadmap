@@ -3,7 +3,6 @@ FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 
 ARG BUILD_CONFIGURATION=Release
-ARG SITE_RELEASE_VERSION=2026-08-05-preview
 ENV DOTNET_CLI_TELEMETRY_OPTOUT=1 \
     DOTNET_NOLOGO=1 \
     NUGET_XMLDOC_MODE=skip
@@ -40,11 +39,13 @@ RUN test -f /app/publish/wwwroot/index.html \
 
 # Serve the generated static files with SPA fallback for direct route navigation.
 FROM nginx:1.27-alpine AS runtime
+ARG SITE_RELEASE_VERSION=2026-08-05-preview-v2
 ENV PORT=8080
 
 LABEL org.opencontainers.image.title="QA Engineering Roadmap" \
       org.opencontainers.image.description="Public QA roadmap and LearningPortal preview" \
-      org.opencontainers.image.source="repository-root"
+      org.opencontainers.image.source="repository-root" \
+      org.opencontainers.image.version="${SITE_RELEASE_VERSION}"
 
 COPY deploy/nginx/default.conf.template /etc/nginx/templates/default.conf.template
 COPY --from=build /app/publish/wwwroot /usr/share/nginx/html
