@@ -12,6 +12,9 @@ builder.WebHost.UseUrls($"http://0.0.0.0:{port}");
 var app = builder.Build();
 var contentTypes = new FileExtensionContentTypeProvider();
 contentTypes.Mappings[".wasm"] = "application/wasm";
+// Blazor downloads ICU globalization data during startup. Unknown extensions
+// are rejected by static-file middleware, leaving the boot screen incomplete.
+contentTypes.Mappings[".dat"] = "application/octet-stream";
 contentTypes.Mappings[".json"] = "application/json";
 contentTypes.Mappings[".webmanifest"] = "application/manifest+json";
 

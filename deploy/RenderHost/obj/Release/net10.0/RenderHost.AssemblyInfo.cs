@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RenderHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6bb8dde1707d0e72ec98a8814e8b755380d81845")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+75de9e5da0c918d0c6c324d5c4a5e580b52af6e5")]
 [assembly: System.Reflection.AssemblyProductAttribute("RenderHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RenderHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
