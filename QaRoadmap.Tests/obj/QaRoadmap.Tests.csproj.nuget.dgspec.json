@@ -13,8 +13,14 @@
         "packagesPath": "C:\\Users\\cave\\.nuget\\packages\\",
         "outputPath": "C:\\Projects\\qaroadmap\\QAroadmap\\QaRoadmap.Tests\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Projects\\qaroadmap\\QAroadmap\\NuGet.Config"
+          "C:\\Projects\\qaroadmap\\QAroadmap\\NuGet.Config",
+          "C:\\Users\\cave\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -369,8 +375,14 @@
         "packagesPath": "C:\\Users\\cave\\.nuget\\packages\\",
         "outputPath": "C:\\Projects\\qaroadmap\\QAroadmap\\QaRoadmap.Web\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Projects\\qaroadmap\\QAroadmap\\NuGet.Config"
+          "C:\\Projects\\qaroadmap\\QAroadmap\\NuGet.Config",
+          "C:\\Users\\cave\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -430,7 +442,7 @@
             "Microsoft.NET.Sdk.WebAssembly.Pack": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.10, )",
+              "version": "[10.0.12, )",
               "autoReferenced": true
             }
           },
@@ -448,7 +460,7 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
-              "version": "[10.0.10, 10.0.10]"
+              "version": "[10.0.12, 10.0.12]"
             }
           ],
           "frameworkReferences": {

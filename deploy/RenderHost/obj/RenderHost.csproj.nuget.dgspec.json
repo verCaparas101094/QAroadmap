@@ -13,8 +13,14 @@
         "packagesPath": "C:\\Users\\cave\\.nuget\\packages\\",
         "outputPath": "C:\\Projects\\qaroadmap\\QAroadmap\\deploy\\RenderHost\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Projects\\qaroadmap\\QAroadmap\\NuGet.Config"
+          "C:\\Projects\\qaroadmap\\QAroadmap\\NuGet.Config",
+          "C:\\Users\\cave\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"

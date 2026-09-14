@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "Pp/b4fVqR3A=",
+  "dgSpecHash": "H0jGX3RKo6o=",
   "success": true,
   "projectFilePath": "C:\\Projects\\qaroadmap\\QAroadmap\\QaRoadmap.Web\\QaRoadmap.Web.csproj",
   "expectedPackageFiles": [
@@ -35,8 +35,8 @@
     "C:\\Users\\cave\\.nuget\\packages\\microsoft.jsinterop\\10.0.10\\microsoft.jsinterop.10.0.10.nupkg.sha512",
     "C:\\Users\\cave\\.nuget\\packages\\microsoft.jsinterop.webassembly\\10.0.10\\microsoft.jsinterop.webassembly.10.0.10.nupkg.sha512",
     "C:\\Users\\cave\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.8\\microsoft.net.illink.tasks.10.0.8.nupkg.sha512",
-    "C:\\Users\\cave\\.nuget\\packages\\microsoft.net.sdk.webassembly.pack\\10.0.10\\microsoft.net.sdk.webassembly.pack.10.0.10.nupkg.sha512",
-    "C:\\Users\\cave\\.nuget\\packages\\microsoft.netcore.app.runtime.mono.browser-wasm\\10.0.10\\microsoft.netcore.app.runtime.mono.browser-wasm.10.0.10.nupkg.sha512"
+    "C:\\Users\\cave\\.nuget\\packages\\microsoft.net.sdk.webassembly.pack\\10.0.12\\microsoft.net.sdk.webassembly.pack.10.0.12.nupkg.sha512",
+    "C:\\Users\\cave\\.nuget\\packages\\microsoft.netcore.app.runtime.mono.browser-wasm\\10.0.12\\microsoft.netcore.app.runtime.mono.browser-wasm.10.0.12.nupkg.sha512"
   ],
   "logs": []
 }
